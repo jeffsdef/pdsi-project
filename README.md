@@ -2,6 +2,8 @@
 
 Projeto de PDSI do IFAL Campus Arapiraca. Jefferson Santos, José Davi e Gabriel Sousa.
 
+[Clique aqui para ir aos slides](https://www.canva.com/design/DAHcm6qy59I/DbMJhSIkTGgAk21eVfWMBw/view?utm_content=DAHcm6qy59I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf0f0a82649)
+
 Compara média, mediana, gaussiano e bilateral em cinco imagens do [conjunto Kodak](https://www.r0k.us/graphics/kodak/), com ruído gaussiano e sal e pimenta. A avaliação compara os resultados visualmente no domínio espacial e mede a potência em altas frequências com a FFT. O PSNR complementa a comparação visual com uma medida de fidelidade à imagem original. A amostra foi limitada a cinco imagens (kodim01 a kodim05) para reduzir a quantidade de painéis.
 
 Abra [pdsi_project.ipynb](pdsi_project.ipynb) no Google Colab e selecione **Ambiente de execução → Executar tudo**. A primeira execução baixa as imagens Kodak. Os 10 painéis, o arquivo `psnr.csv` e os dois gráficos ficam em `resultados/`.
